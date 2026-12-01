@@ -1,12 +1,12 @@
 {
-    "version":  "0.3.17.1",
-    "tag":  "v0.3.17.1",
-    "name":  "0.3.17.1 Windows",
-    "body":  "「阈限：自然色彩」隐藏的节点改为显示成「出乎意料」，不再从节点颜色、右侧预览或路线推荐中暴露真实类型；「情报：隐秘暗语」II、III 改为前两回合、前三回合耐力恢复-1；事件「废弃的支路」暂时不再出现在地图中。",
-    "zip_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.17.1/TEH-TheEmptyHouse-windows.zip",
-    "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.17.1",
-    "zip_size":  213072974,
-    "zip_sha256":  "f32cae71aab397f8553b788a6320bfbb549a3353737688ec0c8234d943f5e317",
+    "version":  "0.3.17.2",
+    "tag":  "v0.3.17.2",
+    "name":  "0.3.17.2 Windows",
+    "body":  "自动更新支持增量补丁：之后的补丁只需下载有改动的部分。本次更新仍需下载完整安装包；更新提示中显示本次需要下载的大小；「化合」升级后改为自选要枯竭的思路；手牌不足时本次尝试不进行。",
+    "zip_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.17.2/TEH-TheEmptyHouse-windows.zip",
+    "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.17.2",
+    "zip_size":  213075203,
+    "zip_sha256":  "fb305be7faa992175fccd06d20d0ba4f2a1482ef16f6fbd6e3fc62d23b3ae6ab",
     "prerelease":  true,
-    "published_at":  "2026-12-01T21:48:33+09:00"
+    "published_at":  "2026-12-01T22:29:05+09:00"
 }
