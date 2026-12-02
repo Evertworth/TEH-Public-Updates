@@ -1,12 +1,18 @@
 {
-    "version":  "0.3.17.2",
-    "tag":  "v0.3.17.2",
-    "name":  "0.3.17.2 Windows",
-    "body":  "自动更新支持增量补丁：之后的补丁只需下载有改动的部分。本次更新仍需下载完整安装包；更新提示中显示本次需要下载的大小；「化合」升级后改为自选要枯竭的思路；手牌不足时本次尝试不进行。",
+    "version":  "0.3.17.3",
+    "tag":  "v0.3.17.3",
+    "name":  "0.3.17.3 Windows",
+    "body":  "深潜顶栏：思路、零件、地图、任务、归档、背包、文件按钮统一移到右上角，战斗中同样显示；战斗中可以查看路线、打开背包；档案、背包、牌堆等面板不再被战斗画面遮住；冲击钻重做：震荡改为给予其它单位2层震荡并获得1层力量，连环钻击改为70%攻击力3次；生命120→105，攻击3→6，穿岩钻额外伤害10→8；晶化钻探机重做：钻头冲击获得1层力量，钻头共振改为13点屏障与4层结晶化，破土改为25%攻击力4次，并调整行动顺序；生命120→95，攻击15→16；大型矿物输送机生命75→55、攻击15→12；「咔咔」生命80→75；敌人死亡后收起头顶的血条与状态；奖励界面点击空白处可取消已选的奖励；损坏与废弃物品不再出现在随机奖励、交换与随机获得物品中；「哀悼」改为直接选择目标使用；修复地图回退后仍能前进、残留事件锁导致卡在地图，以及进入战斗的过渡卡住后无法再进入战斗；修复协议「信息阻塞」「警戒线」的等级名称显示错误。",
     "zip_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.17.2/TEH-TheEmptyHouse-windows.zip",
-    "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.17.2",
+    "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.17.3",
     "zip_size":  213075203,
     "zip_sha256":  "fb305be7faa992175fccd06d20d0ba4f2a1482ef16f6fbd6e3fc62d23b3ae6ab",
     "prerelease":  true,
-    "published_at":  "2026-12-01T22:29:05+09:00"
+    "published_at":  "2026-12-02T20:45:21+09:00",
+    "patch":  {
+                  "base":  "0.3.17.2",
+                  "url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.17.3/TEH-TheEmptyHouse-patch.zip",
+                  "size":  398788,
+                  "sha256":  "3d9487b3657d73f11e70fdbbaf112a349734e05283cff090fe3c4951b39bc5b7"
+              }
 }
