@@ -1,18 +1,18 @@
 {
-    "version":  "0.3.17.5",
-    "tag":  "v0.3.17.5",
-    "name":  "0.3.17.5 Windows",
-    "body":  "普通遭遇里敌人的行动链补齐全部主动行动：矿物输送机与矿产子单位会正常提速，故障信标会使用信号指示，轨道机会使用轨道调度，惰性晶浮体、恨意晶簇、奎斯特行梦虫与「投弹手」也补上了缺失的行动；惰性晶浮体的晶刺角改为持有1层晶刺；修复随机事件转为遭遇战时可能抽到其他层的战斗；读档后不会再错误进入另一层的事件；修复事件中途 SL 后结果不一致：随机事件是否转为战斗、事件内预先抽好的思路，SL 前后保持相同。",
+    "version":  "0.3.17.6",
+    "tag":  "v0.3.17.6",
+    "name":  "0.3.17.6 Windows",
+    "body":  "音色现在可以花费议程、思绪库与过往论中的「起音」（枯竭区、旁置区不算）。音色思路的音色费用随之上调：促音音节、不协和音、装饰音、众赞歌 1→2，副歌渐进、激情澎湃、噪音墙、还韵 2→3，倚音 3→4，狂想曲 6→8，断奏强击 2(1)→3(2)；「渐弱」只花费议程中的起音；设置新增「音色仅消耗议程中的起音」（默认关闭）：开启后恢复旧规则与旧音色费用；「主导动机」重做：2费，造成6(9)点伤害；若在过往论中，「起音」的效果改为「将本思路置入议程且耐力需求-1」；「引论」重做：A，5(4)费2音色，立论时，额外选择1个观点；「对照舞曲」重做：3(2)费，立论2；本思路立论时，若选择了「爆炸？」或「稳定？」，额外触发1次相反的观点；「间奏曲」重做：3(2)费，本回合每打出2张「起音」，选择1张议程中的思路获得1次立论；数值调整：断奏强击伤害 11(12)→13(16)；混音变奏伤害 6/9/10→10/13/16；华彩经句 5(7)→7(10)；压哨改为 4+5(6+6)；点赞 3→2费；开始实验 4(2)→3(2)费；遁音 1级改为枯竭3张；修复「炼金原理」降低的耐力需求在回合结束时没有恢复；卡牌积木编辑器与「开创」改用新的费用模型：0费思路也有基础价值，费用越高每点耐力越值钱，稀有度越高同费用的数值越高。",
     "zip_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.17.2/TEH-TheEmptyHouse-windows.zip",
-    "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.17.5",
+    "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.17.6",
     "zip_size":  213075203,
     "zip_sha256":  "fb305be7faa992175fccd06d20d0ba4f2a1482ef16f6fbd6e3fc62d23b3ae6ab",
     "prerelease":  true,
-    "published_at":  "2026-12-03T22:21:23+09:00",
+    "published_at":  "2026-12-04T02:53:46+09:00",
     "patch":  {
                   "base":  "0.3.17.2",
-                  "url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.17.5/TEH-TheEmptyHouse-patch.zip",
-                  "size":  1166906,
-                  "sha256":  "617e926e5b6e516e9d916383f5bbe980f69565aaa11fbf51919757aedaff13d9"
+                  "url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.17.6/TEH-TheEmptyHouse-patch.zip",
+                  "size":  1339203,
+                  "sha256":  "3abbd81392bb8a4879ecd426f5625ae5f683a295f733e3daf867d7b692810f7e"
               }
 }
