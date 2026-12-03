@@ -1,18 +1,18 @@
 {
-    "version":  "0.3.17.4",
-    "tag":  "v0.3.17.4",
-    "name":  "0.3.17.4 Windows",
-    "body":  "调整第一层、第二层普通遭遇的敌人数值与行动顺序：前段更不容易掉大血，中后段保留压力，多敌人战斗里集中处理其中一个可以卸掉一部分压力；修复若干攻击实际结算两次：奎斯特先锋虫的冲锋与裂伤、奎斯特涎噬虫的溶甲、奎斯特行梦虫的行梦与梦魇；兰克斯蛛花只在行动链写明时才会召唤；奎斯特行梦虫不再因耐力不足而每回合只能入梦；修复晶簇的憎恨、敌视、灭杀不生效：本回合打出的第一张思路现在会正确触发；「长效：奥卡姆剃刀」II 使险洞环声概率减半、厄敌当前变为两倍；III 使险洞环声不再出现、厄敌当前变为三倍。权重为 0 的事件类型不再生成；「阈限：自然色彩」II 同时隐藏出乎意料与险洞环声，III 再隐藏厄敌当前；「悦耳聆听」降为 A，改为每花费 2 点音色视作打出 1 张起音，并会正常触发打出后的效果；「共振」改为能力牌；战斗奖励、事件选牌与商店十连改为同一套稀有度抽取：先定稀有度，再在该稀有度内取卡；启动登录改为首次自行输入名称和密码，确认后记住，之后自动填入。",
+    "version":  "0.3.17.5",
+    "tag":  "v0.3.17.5",
+    "name":  "0.3.17.5 Windows",
+    "body":  "普通遭遇里敌人的行动链补齐全部主动行动：矿物输送机与矿产子单位会正常提速，故障信标会使用信号指示，轨道机会使用轨道调度，惰性晶浮体、恨意晶簇、奎斯特行梦虫与「投弹手」也补上了缺失的行动；惰性晶浮体的晶刺角改为持有1层晶刺；修复随机事件转为遭遇战时可能抽到其他层的战斗；读档后不会再错误进入另一层的事件；修复事件中途 SL 后结果不一致：随机事件是否转为战斗、事件内预先抽好的思路，SL 前后保持相同。",
     "zip_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.17.2/TEH-TheEmptyHouse-windows.zip",
-    "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.17.4",
+    "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.17.5",
     "zip_size":  213075203,
     "zip_sha256":  "fb305be7faa992175fccd06d20d0ba4f2a1482ef16f6fbd6e3fc62d23b3ae6ab",
     "prerelease":  true,
-    "published_at":  "2026-12-03T13:30:54+09:00",
+    "published_at":  "2026-12-03T22:21:23+09:00",
     "patch":  {
                   "base":  "0.3.17.2",
-                  "url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.17.4/TEH-TheEmptyHouse-patch.zip",
-                  "size":  1084176,
-                  "sha256":  "21d45ed78d1c8b105d8c0a1e931e9f4d16d643854dc17eb7f54eeb8898c3b361"
+                  "url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.17.5/TEH-TheEmptyHouse-patch.zip",
+                  "size":  1166906,
+                  "sha256":  "617e926e5b6e516e9d916383f5bbe980f69565aaa11fbf51919757aedaff13d9"
               }
 }
