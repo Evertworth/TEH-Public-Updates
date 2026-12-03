@@ -1,18 +1,18 @@
 {
-    "version":  "0.3.17.3",
-    "tag":  "v0.3.17.3",
-    "name":  "0.3.17.3 Windows",
-    "body":  "深潜顶栏：思路、零件、地图、任务、归档、背包、文件按钮统一移到右上角，战斗中同样显示；战斗中可以查看路线、打开背包；档案、背包、牌堆等面板不再被战斗画面遮住；冲击钻重做：震荡改为给予其它单位2层震荡并获得1层力量，连环钻击改为70%攻击力3次；生命120→105，攻击3→6，穿岩钻额外伤害10→8；晶化钻探机重做：钻头冲击获得1层力量，钻头共振改为13点屏障与4层结晶化，破土改为25%攻击力4次，并调整行动顺序；生命120→95，攻击15→16；大型矿物输送机生命75→55、攻击15→12；「咔咔」生命80→75；敌人死亡后收起头顶的血条与状态；奖励界面点击空白处可取消已选的奖励；损坏与废弃物品不再出现在随机奖励、交换与随机获得物品中；「哀悼」改为直接选择目标使用；修复地图回退后仍能前进、残留事件锁导致卡在地图，以及进入战斗的过渡卡住后无法再进入战斗；修复协议「信息阻塞」「警戒线」的等级名称显示错误。",
+    "version":  "0.3.17.4",
+    "tag":  "v0.3.17.4",
+    "name":  "0.3.17.4 Windows",
+    "body":  "调整第一层、第二层普通遭遇的敌人数值与行动顺序：前段更不容易掉大血，中后段保留压力，多敌人战斗里集中处理其中一个可以卸掉一部分压力；修复若干攻击实际结算两次：奎斯特先锋虫的冲锋与裂伤、奎斯特涎噬虫的溶甲、奎斯特行梦虫的行梦与梦魇；兰克斯蛛花只在行动链写明时才会召唤；奎斯特行梦虫不再因耐力不足而每回合只能入梦；修复晶簇的憎恨、敌视、灭杀不生效：本回合打出的第一张思路现在会正确触发；「长效：奥卡姆剃刀」II 使险洞环声概率减半、厄敌当前变为两倍；III 使险洞环声不再出现、厄敌当前变为三倍。权重为 0 的事件类型不再生成；「阈限：自然色彩」II 同时隐藏出乎意料与险洞环声，III 再隐藏厄敌当前；「悦耳聆听」降为 A，改为每花费 2 点音色视作打出 1 张起音，并会正常触发打出后的效果；「共振」改为能力牌；战斗奖励、事件选牌与商店十连改为同一套稀有度抽取：先定稀有度，再在该稀有度内取卡；启动登录改为首次自行输入名称和密码，确认后记住，之后自动填入。",
     "zip_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.17.2/TEH-TheEmptyHouse-windows.zip",
-    "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.17.3",
+    "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.17.4",
     "zip_size":  213075203,
     "zip_sha256":  "fb305be7faa992175fccd06d20d0ba4f2a1482ef16f6fbd6e3fc62d23b3ae6ab",
     "prerelease":  true,
-    "published_at":  "2026-12-02T20:45:21+09:00",
+    "published_at":  "2026-12-03T13:30:54+09:00",
     "patch":  {
                   "base":  "0.3.17.2",
-                  "url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.17.3/TEH-TheEmptyHouse-patch.zip",
-                  "size":  398788,
-                  "sha256":  "3d9487b3657d73f11e70fdbbaf112a349734e05283cff090fe3c4951b39bc5b7"
+                  "url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.17.4/TEH-TheEmptyHouse-patch.zip",
+                  "size":  1084176,
+                  "sha256":  "21d45ed78d1c8b105d8c0a1e931e9f4d16d643854dc17eb7f54eeb8898c3b361"
               }
 }
