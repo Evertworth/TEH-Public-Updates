@@ -1,18 +1,18 @@
 {
-    "version":  "0.3.17.10",
-    "tag":  "v0.3.17.10",
-    "name":  "0.3.17.10 Windows",
-    "body":  "对照舞曲改为5费、立论3，升级后立论4。设邀的立论改为4。遗韵改为3费。间奏曲改为4(3)费；和弦构筑抽牌改为1/2/2。探索伤害改为4(7)，动机伤害改为6(8)，全称命题伤害改为8(10)；修复「定格」选择思路后没有进入议程；修复敌人打出需要选择思路的牌时，那些牌出现在你的议程里并且点不中，后续效果因此中断。敌人现在自己选择自己的牌，选中的牌以卡背显示；思路展示页右下角增加「评估」。卡牌积木编辑器与「开创」改用加减分账本：1点伤害记100分，按费用给出合模区间，增益加分、代价减分。",
+    "version":  "0.3.17.11",
+    "tag":  "v0.3.17.11",
+    "name":  "0.3.17.11 Windows",
+    "body":  "修复连续几个岔口都进入「布告栏」。岔口上已经生成的机遇事件会打开它自己；同一场普通战斗在前段、中段、后段各最多出现一次。前段出现过的遭遇，仍可以在中段或后段再出现一次。",
     "zip_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.17.2/TEH-TheEmptyHouse-windows.zip",
-    "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.17.10",
+    "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.17.11",
     "zip_size":  213075203,
     "zip_sha256":  "fb305be7faa992175fccd06d20d0ba4f2a1482ef16f6fbd6e3fc62d23b3ae6ab",
     "prerelease":  true,
-    "published_at":  "2026-12-05T02:00:39+09:00",
+    "published_at":  "2026-12-05T03:06:57+09:00",
     "patch":  {
                   "base":  "0.3.17.2",
-                  "url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.17.10/TEH-TheEmptyHouse-patch.zip",
-                  "size":  1555840,
-                  "sha256":  "d506676b55911ab2dfaa24e1fbca8bc7c1b4860259a7b998d60d88c59620cb85"
+                  "url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.17.11/TEH-TheEmptyHouse-patch.zip",
+                  "size":  1558088,
+                  "sha256":  "21304a03dc16caf9c47deec88c5d796d05a4e2bef898e532f71f99b2e09a7d09"
               }
 }
