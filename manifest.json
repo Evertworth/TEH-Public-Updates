@@ -1,18 +1,18 @@
 {
-    "version":  "0.3.17.9",
-    "tag":  "v0.3.17.9",
-    "name":  "0.3.17.9 Windows",
-    "body":  "晶刺改为反伤N：反射N点伤害并给予N层流血。惰性晶浮体的晶刺角改为持有2层晶刺；「入梦」的说明改为与实际效果一致：非思路单位无法行动；思路单位的所有思路获得「非稳」；修复第二层选择「相得益彰」后事件空白，会正常进入「悔恨的遗物」；「调式转换」打出后飞回思绪库，不再停在处理区消失；修复无面的晶化实体变为恶性思绪后，召唤近处爱意晶簇时自身立绘错误变大；修复时间停滞带后段重进后丢失轨道机，退回中段阵容。",
+    "version":  "0.3.17.10",
+    "tag":  "v0.3.17.10",
+    "name":  "0.3.17.10 Windows",
+    "body":  "对照舞曲改为5费、立论3，升级后立论4。设邀的立论改为4。遗韵改为3费。间奏曲改为4(3)费；和弦构筑抽牌改为1/2/2。探索伤害改为4(7)，动机伤害改为6(8)，全称命题伤害改为8(10)；修复「定格」选择思路后没有进入议程；修复敌人打出需要选择思路的牌时，那些牌出现在你的议程里并且点不中，后续效果因此中断。敌人现在自己选择自己的牌，选中的牌以卡背显示；思路展示页右下角增加「评估」。卡牌积木编辑器与「开创」改用加减分账本：1点伤害记100分，按费用给出合模区间，增益加分、代价减分。",
     "zip_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.17.2/TEH-TheEmptyHouse-windows.zip",
-    "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.17.9",
+    "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.17.10",
     "zip_size":  213075203,
     "zip_sha256":  "fb305be7faa992175fccd06d20d0ba4f2a1482ef16f6fbd6e3fc62d23b3ae6ab",
     "prerelease":  true,
-    "published_at":  "2026-12-04T20:44:32+09:00",
+    "published_at":  "2026-12-05T02:00:39+09:00",
     "patch":  {
                   "base":  "0.3.17.2",
-                  "url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.17.9/TEH-TheEmptyHouse-patch.zip",
-                  "size":  1497691,
-                  "sha256":  "6477fceeef5341c8342be3ed66003a5088a1dda36bc6805e4fe26309081a942e"
+                  "url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.17.10/TEH-TheEmptyHouse-patch.zip",
+                  "size":  1555840,
+                  "sha256":  "d506676b55911ab2dfaa24e1fbca8bc7c1b4860259a7b998d60d88c59620cb85"
               }
 }
