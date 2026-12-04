@@ -1,18 +1,18 @@
 {
-    "version":  "0.3.17.8",
-    "tag":  "v0.3.17.8",
-    "name":  "0.3.17.8 Windows",
-    "body":  "设置「音色仅消耗议程中的起音」开启后，音色思路改用单独的费用与数值。开启时：促音音节音色1、伤害7/10/11；伏击音色2、伤害12/15/18；倚音音色4、伤害4/7；众赞歌0费1音色；副歌渐进、灵感、噪音墙、还韵音色2；不协和音、装饰音、引论音色1；跳音音色3、伤害2/3；狂想曲音色6；律动形态费用1/0；断奏强击音色2(1)、伤害7/9；灵感回复耐力1/2/2；不协和音伤害10/12；装饰音伤害5/8；噪音墙伤害14/18。关闭时仍可花费议程、思绪库与过往论中的起音，沿用上一套数值；众赞歌屏障 5(8)→9(12)。渐弱伤害 5(8)→8(10)，仍只花费议程中的起音；「引论」改为每回合首次立论时额外选择1个观点；同一次立论里多选的观点互不相同；修复战斗中「发现」卡死：打过一场并看完胜利奖励后，再进战斗使用发现（如宣叙）时，选牌界面会正常弹出；塌方临近时，行动条下方会提示剩余回合；进入判定后提示本回合预计受到的伤害。碎石只落在近处的空位；第一层终局站位：无面的晶化实体居中，召唤的爱意晶簇出现在近处两侧；边界工业平台召唤的奎斯特瓢虫出现在远处两侧。矿坑边界、藏匿处、通路标识的卡牌奖励只出 S；治疗类意图会显示实际治疗量。占两格的敌人优先站在中间。",
+    "version":  "0.3.17.9",
+    "tag":  "v0.3.17.9",
+    "name":  "0.3.17.9 Windows",
+    "body":  "晶刺改为反伤N：反射N点伤害并给予N层流血。惰性晶浮体的晶刺角改为持有2层晶刺；「入梦」的说明改为与实际效果一致：非思路单位无法行动；思路单位的所有思路获得「非稳」；修复第二层选择「相得益彰」后事件空白，会正常进入「悔恨的遗物」；「调式转换」打出后飞回思绪库，不再停在处理区消失；修复无面的晶化实体变为恶性思绪后，召唤近处爱意晶簇时自身立绘错误变大；修复时间停滞带后段重进后丢失轨道机，退回中段阵容。",
     "zip_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.17.2/TEH-TheEmptyHouse-windows.zip",
-    "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.17.8",
+    "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.17.9",
     "zip_size":  213075203,
     "zip_sha256":  "fb305be7faa992175fccd06d20d0ba4f2a1482ef16f6fbd6e3fc62d23b3ae6ab",
     "prerelease":  true,
-    "published_at":  "2026-12-04T18:40:14+09:00",
+    "published_at":  "2026-12-04T20:44:32+09:00",
     "patch":  {
                   "base":  "0.3.17.2",
-                  "url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.17.8/TEH-TheEmptyHouse-patch.zip",
-                  "size":  1472420,
-                  "sha256":  "201eaf40bb46e583f03cbe62daf50f478e154530504f8555d0a73ebd7ffaae22"
+                  "url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.17.9/TEH-TheEmptyHouse-patch.zip",
+                  "size":  1497691,
+                  "sha256":  "6477fceeef5341c8342be3ed66003a5088a1dda36bc6805e4fe26309081a942e"
               }
 }
