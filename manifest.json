@@ -1,18 +1,18 @@
 {
-    "version":  "0.3.17.11",
-    "tag":  "v0.3.17.11",
-    "name":  "0.3.17.11 Windows",
-    "body":  "修复连续几个岔口都进入「布告栏」。岔口上已经生成的机遇事件会打开它自己；同一场普通战斗在前段、中段、后段各最多出现一次。前段出现过的遭遇，仍可以在中段或后段再出现一次。",
+    "version":  "0.3.17.12",
+    "tag":  "v0.3.17.12",
+    "name":  "0.3.17.12 Windows",
+    "body":  "「起音」获得「自指」。一张思路被视为某张牌时，牌名判定、议程豁免和失去思绪都按那张牌的牌名计算；「间奏曲」改为2(1)费：选择至多3张思路变化为「起音」。本回合，每当你打出1张「起音」，下一张思路的音色-1；「观星」改为4(2)费：你的「起音」失去思绪。每当你获得1张「起音」，该思路失去思绪并执行立论，次数等于本场已打出的观星张数；「快节奏」改为0费：本回合你的「起音」不占据议程上限，本思路被视为「起音」。「遁音」改为2费：你的「起音」不再占用议程上限。「赋格呈示部」改为本回合带有「自指」的思路不占用议程上限；「群狼形态」改为每消耗若干张起音，随机获得1点力量或效率。「主导动机」改为0费，在过往论中将本思路置入议程且伤害-2。「狂想曲」改为先随机造成伤害，再对受到伤害的敌人给予破防和虚弱；「律动催化」改为0费，议程中置入起音。「恶劣杂音」改为0费，屏障等于弃置起音数的四倍。「众赞歌」改为0费，只获得屏障。「演奏」下回合的起音改置入思绪库。「轮舞！」改为将具有「非稳」的「起音+」置入思绪库。「倚音」置入的起音改为「非稳」。「繁星序列」改为置入起音+。「还韵」在过往论中抽取思路时回到议程；费用：协奏 2→1，定音鼓点 2→1，宽场 1→2。藏品《安德鲁变奏曲》改为战斗开始时将2张起音置入思绪库。关键词「坦诚负」改名为「欺瞒」；上传铭牌前，若本局还没有铭刻思路，会先铸造一张并记入铭牌。战斗奖励牌较多时，确认键保持在屏幕内。",
     "zip_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.17.2/TEH-TheEmptyHouse-windows.zip",
-    "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.17.11",
+    "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.17.12",
     "zip_size":  213075203,
     "zip_sha256":  "fb305be7faa992175fccd06d20d0ba4f2a1482ef16f6fbd6e3fc62d23b3ae6ab",
     "prerelease":  true,
-    "published_at":  "2026-12-05T03:06:57+09:00",
+    "published_at":  "2026-12-06T23:52:00+09:00",
     "patch":  {
                   "base":  "0.3.17.2",
-                  "url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.17.11/TEH-TheEmptyHouse-patch.zip",
-                  "size":  1558088,
-                  "sha256":  "21304a03dc16caf9c47deec88c5d796d05a4e2bef898e532f71f99b2e09a7d09"
+                  "url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.17.12/TEH-TheEmptyHouse-patch.zip",
+                  "size":  1904692,
+                  "sha256":  "dea28425f45d3321f94a7354b650dceff0ff6cb57732359ed8d10ca0c8bcb6b1"
               }
 }
