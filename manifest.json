@@ -5,8 +5,8 @@
     "body":  "调整战斗站位和遮挡表现。指向被掩藏的敌人时，前方单位会变为半透明，暂时让出血条和意图；敌人的血条、状态和意图随立绘宽度缩放，血量数字保持清晰。意图数值移到对应图标上方；悬停或瞄准同一单位 0.75 秒后，可在屏幕侧边查看全部状态、层数和计数。状态较多时可用滚轮浏览；调整特朗论派弹仓的位置和大小，更新事件界面、插图与音乐。",
     "zip_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.18/TEH-TheEmptyHouse-windows.zip",
     "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.18",
-    "zip_size":  209390841,
-    "zip_sha256":  "67e51947d2c39d67999c3c9339c8d5d7aa7c1e606fc7700d0109ebb2d8ed5b1f",
+    "zip_size":  209386085,
+    "zip_sha256":  "169f78bee04b63721b96dc2a7b1ce116f08a4ee3e96447d7bbda7a6292262d2a",
     "prerelease":  true,
-    "published_at":  "2026-12-13T20:31:06+09:00"
+    "published_at":  "2026-12-14T01:58:51+09:00"
 }
