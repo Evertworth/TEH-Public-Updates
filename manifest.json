@@ -1,12 +1,12 @@
 {
-    "version":  "0.3.18",
-    "tag":  "v0.3.18",
-    "name":  "0.3.18 Windows",
-    "body":  "调整战斗站位和遮挡表现。指向被掩藏的敌人时，前方单位会变为半透明，暂时让出血条和意图；敌人的血条、状态和意图随立绘宽度缩放，血量数字保持清晰。意图数值移到对应图标上方；悬停或瞄准同一单位 0.75 秒后，可在屏幕侧边查看全部状态、层数和计数。状态较多时可用滚轮浏览；调整特朗论派弹仓的位置和大小，更新事件界面、插图与音乐。",
-    "zip_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.18/TEH-TheEmptyHouse-windows.zip",
-    "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.18",
-    "zip_size":  209386085,
-    "zip_sha256":  "169f78bee04b63721b96dc2a7b1ce116f08a4ee3e96447d7bbda7a6292262d2a",
-    "prerelease":  true,
-    "published_at":  "2026-12-14T01:58:51+09:00"
+    "version": "0.3.18.1",
+    "tag": "v0.3.18.1",
+    "name": "0.3.18.1 Windows",
+    "body": "制式无人机与「缪斯之眼」支持代打。制式无人机优先保命，缪斯会结合敌方意图、行动和手牌规划连招。修复「缪斯演算」在后续回合未置入议程的问题。持有「缪斯之眼」时，维修优先作用于原型机。代打与手动出牌使用相同的结算顺序。当前思路落区后再打下一张，弃置触发的跃进按插入栈结算。双方各自共用一条独立的冲刺骰序。洗牌和随机选目标不再改变冲刺点数，跳过判定不消耗骰位。新增行为论派、统一论派等思路，更新部分敌人的动作、地图图标、战斗反馈与状态框。",
+    "zip_url": "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.18.1/TEH-TheEmptyHouse-windows.zip",
+    "page_url": "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.18.1",
+    "zip_size": 866626881,
+    "zip_sha256": "5bef9b5e37893df5f1f9ed5105fc21cd416d2680b656da1aba714499b79bbe36",
+    "prerelease": true,
+    "published_at": "2026-12-24T15:30:43+09:00"
 }
