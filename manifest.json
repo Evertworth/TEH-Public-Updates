@@ -1,18 +1,18 @@
 {
-    "version":  "0.3.18.3",
-    "tag":  "v0.3.18.3",
-    "name":  "0.3.18.3 Windows",
-    "body":  "「调音」重做：当你的议程拥有 N 张思路时，自动打出带有「调音 N」的思路，同一思路每回合只自动打出一次；调音计数只算仍在议程里的思路，飞行中的牌不计入；「立论」系统暂时停用，立论相关的牌面效果、音调与提示不再出现，代码与数据保留；「随论」「不早说」「臆想天开」改为在调音自动打出时触发；修复敌人被拉近、击退或体型变化后，血条、状态栏和意图变模糊的问题；修复窗口放大或调整 UI 缩放后，战斗画面与敌人立绘变模糊的问题。",
+    "version":  "0.3.18.4",
+    "tag":  "v0.3.18.4",
+    "name":  "0.3.18.4 Windows",
+    "body":  "修复战斗开始时卡死、闪退的问题。",
     "zip_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.18.2/TEH-TheEmptyHouse-windows.zip",
-    "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.18.3",
+    "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.18.4",
     "zip_size":  516414486,
     "zip_sha256":  "f92740a33553a46c84f556fc2b7810c56c0c3e8de9e89433574d09d53279756b",
     "prerelease":  true,
-    "published_at":  "2026-12-30T12:52:19+09:00",
+    "published_at":  "2026-12-30T13:06:57+09:00",
     "patch":  {
                   "base":  "0.3.18.2",
-                  "url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.18.3/TEH-TheEmptyHouse-patch.zip",
-                  "size":  376777,
-                  "sha256":  "cf8272b03661dd829caa89f4d9704190090ddf845b0e45bd129a6a32237a1180"
+                  "url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.18.4/TEH-TheEmptyHouse-patch.zip",
+                  "size":  376599,
+                  "sha256":  "9d579af0cdbda6aa329acdeaca534f815037412c4a1b5101081c622e95d180ac"
               }
 }
