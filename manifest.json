@@ -1,18 +1,18 @@
 {
-    "version":  "0.3.18.6",
-    "tag":  "v0.3.18.6",
-    "name":  "0.3.18.6 Windows",
-    "body":  "非巨型敌人的意图框、血条和状态区改为与判定框同宽对齐。",
+    "version":  "0.3.18.7",
+    "tag":  "v0.3.18.7",
+    "name":  "0.3.18.7 Windows",
+    "body":  "修复牌结算完成后手牌数刚好满足「调音」时没有自动打出的问题。",
     "zip_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.18.2/TEH-TheEmptyHouse-windows.zip",
-    "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.18.6",
+    "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.18.7",
     "zip_size":  516414486,
     "zip_sha256":  "f92740a33553a46c84f556fc2b7810c56c0c3e8de9e89433574d09d53279756b",
     "prerelease":  true,
-    "published_at":  "2026-12-30T13:43:16+09:00",
+    "published_at":  "2026-12-30T14:15:54+09:00",
     "patch":  {
                   "base":  "0.3.18.2",
-                  "url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.18.6/TEH-TheEmptyHouse-patch.zip",
-                  "size":  376692,
-                  "sha256":  "9af6d74a7aee29e400eac12922da2582d7e18d6686277d373cf1a953f0de7801"
+                  "url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.18.7/TEH-TheEmptyHouse-patch.zip",
+                  "size":  376723,
+                  "sha256":  "5bf21ce8f245d1fa2b8015a97b868274d424524b8e26cfcabd02f5980fb92358"
               }
 }
