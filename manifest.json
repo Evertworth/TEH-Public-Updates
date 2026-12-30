@@ -1,18 +1,18 @@
 {
-    "version":  "0.3.18.7",
-    "tag":  "v0.3.18.7",
-    "name":  "0.3.18.7 Windows",
-    "body":  "修复牌结算完成后手牌数刚好满足「调音」时没有自动打出的问题。",
+    "version":  "0.3.18.8",
+    "tag":  "v0.3.18.8",
+    "name":  "0.3.18.8 Windows",
+    "body":  "修复「调音」有时在当前牌尚未结算完时就自动打出的问题，现在会等当前牌完整结算后再判断；修复「开始实验」在抽牌后没有触发升级选牌的问题，回合开始抽牌也会正常触发。",
     "zip_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.18.2/TEH-TheEmptyHouse-windows.zip",
-    "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.18.7",
+    "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.18.8",
     "zip_size":  516414486,
     "zip_sha256":  "f92740a33553a46c84f556fc2b7810c56c0c3e8de9e89433574d09d53279756b",
     "prerelease":  true,
-    "published_at":  "2026-12-30T14:15:54+09:00",
+    "published_at":  "2026-12-30T19:10:57+09:00",
     "patch":  {
                   "base":  "0.3.18.2",
-                  "url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.18.7/TEH-TheEmptyHouse-patch.zip",
-                  "size":  376723,
-                  "sha256":  "5bf21ce8f245d1fa2b8015a97b868274d424524b8e26cfcabd02f5980fb92358"
+                  "url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.18.8/TEH-TheEmptyHouse-patch.zip",
+                  "size":  377046,
+                  "sha256":  "0bace01c2e7a113519e782b4b21bff89c3e2c2db53c1f8b2ee62e45a14bb25ab"
               }
 }
