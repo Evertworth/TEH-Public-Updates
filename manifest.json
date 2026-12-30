@@ -1,18 +1,18 @@
 {
-    "version":  "0.3.18.5",
-    "tag":  "v0.3.18.5",
-    "name":  "0.3.18.5 Windows",
-    "body":  "恢复敌人血条、状态栏和意图随立绘大小缩放，同时保持文字与图标清晰。",
+    "version":  "0.3.18.6",
+    "tag":  "v0.3.18.6",
+    "name":  "0.3.18.6 Windows",
+    "body":  "非巨型敌人的意图框、血条和状态区改为与判定框同宽对齐。",
     "zip_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.18.2/TEH-TheEmptyHouse-windows.zip",
-    "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.18.5",
+    "page_url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/tag/v0.3.18.6",
     "zip_size":  516414486,
     "zip_sha256":  "f92740a33553a46c84f556fc2b7810c56c0c3e8de9e89433574d09d53279756b",
     "prerelease":  true,
-    "published_at":  "2026-12-30T13:30:15+09:00",
+    "published_at":  "2026-12-30T13:43:16+09:00",
     "patch":  {
                   "base":  "0.3.18.2",
-                  "url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.18.5/TEH-TheEmptyHouse-patch.zip",
-                  "size":  376581,
-                  "sha256":  "008bdc6223944cb217b49fd51eb4a28ec02d194e37cfb661c340fa158637db7c"
+                  "url":  "https://github.com/Evertworth/TEH-Public-Updates/releases/download/v0.3.18.6/TEH-TheEmptyHouse-patch.zip",
+                  "size":  376692,
+                  "sha256":  "9af6d74a7aee29e400eac12922da2582d7e18d6686277d373cf1a953f0de7801"
               }
 }
